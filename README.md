@@ -1,12 +1,12 @@
 <div align="center">
 
-  ˚　　　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍  
- 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.
+  ˚　　*　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦  
+ 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.  *
  <p style="line-height: 1.8; font-size: 1.1em; max-width: 780px; margin: 30px auto;"><br>
-    The universe has a beginning, but no end.<br><br>
-    — Infinite 🌌<br><br>
-    Stars, too, have their own beginnings, but their own power results in their destruction.<br><br>
-   — Finite ⭐<br><br>
+    The universe is written in the language of mathematics<br><br>
+    — Galileo Galilei 🌌🔭<br><br>
+    The ideals which have lighted my way, and time after time have given me new courage to face life cheerfully, have been Kindness, Beauty, and Truth.<br><br>
+   — Albert Einstein ⭐<br><br>
 </p>
 
 ⠀⠀⠀˚　✦　.　.  ˚　.　 . ✦　　˚　 . ★ ⋆ . . 　˚ 　*　　✦　.　.　✦　˚ 　.˚　✦　.　　 . ✦⠀˚⠀⠀⠀
@@ -20,6 +20,7 @@
   <p>
     🎮 Game dev for fun<br>
     🤖 Learning robotics, and highly enthusiastic about it<br>
+    ☁️ Passionate about Cloud Computing<br>
     📚 Love going out with friends, anime, math, games and books<br>
     💬 I enjoy talking and meeting new people
   </p>
