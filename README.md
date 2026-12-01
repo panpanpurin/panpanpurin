@@ -1,11 +1,11 @@
 <div align="center">
 
-  ˚　　*　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦   * ˚ 
- 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.  *    .
+  ˚　　*　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦  
+ 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.  *
  <p style="line-height: 1.8; font-size: 1.1em; max-width: 780px; margin: 30px auto;"><br>
     The universe is written in the language of mathematics<br><br>
     — Galileo Galilei 🌌🔭<br><br>
-    The ideals which have lighted my way, and time after time have given me new courage to face life cheerfully, have been Kindness, Beauty, and Truth<br><br>
+    The ideals which have lighted my way, and time after time have given me new courage to face life cheerfully, have been kindness, beauty, and truth<br><br>
    — Albert Einstein ⭐<br><br>
 </p>
 
