@@ -1,7 +1,7 @@
 <div align="center">
 
-  ˚　　*　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦    *  ˚ 
- 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.  *    .   .
+  ˚　　*　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦   * ˚ 
+ 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.  *    .
  <p style="line-height: 1.8; font-size: 1.1em; max-width: 780px; margin: 30px auto;"><br>
     The universe is written in the language of mathematics<br><br>
     — Galileo Galilei 🌌🔭<br><br>
