@@ -1,7 +1,7 @@
 <div align="center">
 
-  ˚　　*　　✦　　　.　　. 🪐　 ˚　.　　　　 　　.　　　　　　 ✦　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦  
- 　　.  　 　　　˚　　　　　*　　 　　✦　　　.　　.　　　✦　　˚ 　　　 　　˚　.　*　　. 　˚　　.  *
+  ✦　☀️　˚　　.　✦　.  🪐　 ˚　✦　　.　　 ✦　　.　　　✦　　　 *　　　.　　˚　🌒　　　　. ✦ 　🌍˚　.　 ✦  
+ 　　 ˚　　　˚　　˚　　　*　　 ˚　　.　　　*　　.　　　✦　　˚ 　　　✦ 　　˚　.　*　　. 　˚　　. 
  <p style="line-height: 1.8; font-size: 1.1em; max-width: 780px; margin: 30px auto;"><br>
     The universe is written in the language of mathematics<br><br>
     — Galileo Galilei 🌌🔭<br><br>
@@ -20,7 +20,7 @@
   <p>
     🎮 Game dev for fun<br>
     🤖 Learning robotics, and highly enthusiastic about it<br>
-    ☁️ Passionate about Cloud Computing<br>
+    ☁️ Passionate about cloud computing<br>
     📚 Love going out with friends, anime, math, games and books<br>
     💬 I enjoy talking and meeting new people
   </p>
